@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    { "id": "root", "value": "Root" },
+    { "id": "left", "value": "Left Child" },
+    { "id": "right", "value": "Right Child" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "root", "target": "left" },
+    { "id": "e2", "source": "root", "target": "right" }
+  ]
+}

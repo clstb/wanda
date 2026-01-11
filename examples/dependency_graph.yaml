@@ -1,0 +1,42 @@
+nodes:
+  - id: app
+    value: Application
+  - id: api
+    value: API Layer
+  - id: service
+    value: Business Logic
+  - id: database
+    value: Database
+  - id: cache
+    value: Cache
+  - id: queue
+    value: Message Queue
+  - id: auth
+    value: Authentication
+  - id: logger
+    value: Logging
+edges:
+  - id: e1
+    source: app
+    target: api
+  - id: e2
+    source: api
+    target: auth
+  - id: e3
+    source: api
+    target: service
+  - id: e4
+    source: service
+    target: database
+  - id: e5
+    source: service
+    target: cache
+  - id: e6
+    source: service
+    target: queue
+  - id: e7
+    source: service
+    target: logger
+  - id: e8
+    source: auth
+    target: database

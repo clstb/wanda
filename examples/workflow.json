@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    { "id": "1", "value": "Start" },
+    { "id": "2", "value": "Process A" },
+    { "id": "3", "value": "Process B" },
+    { "id": "4", "value": "Decision" },
+    { "id": "5", "value": "Result X" },
+    { "id": "6", "value": "Result Y" },
+    { "id": "7", "value": "Merge" },
+    { "id": "8", "value": "End" }
+  ],
+  "edges": [
+    { "id": "e1", "source": "1", "target": "2" },
+    { "id": "e2", "source": "1", "target": "3" },
+    { "id": "e3", "source": "2", "target": "4" },
+    { "id": "e4", "source": "3", "target": "4" },
+    { "id": "e5", "source": "4", "target": "5" },
+    { "id": "e6", "source": "4", "target": "6" },
+    { "id": "e7", "source": "5", "target": "7" },
+    { "id": "e8", "source": "6", "target": "7" },
+    { "id": "e9", "source": "7", "target": "8" }
+  ]
+}

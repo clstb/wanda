@@ -1,0 +1,31 @@
+linters:
+  enable:
+    - errcheck
+    - gosimple
+    - govet
+    - ineffassign
+    - staticcheck
+    - typecheck
+    - unused
+    - goimports
+    - misspell
+    - unparam
+    - gocritic
+
+linters-settings:
+  govet:
+    enable:
+      - shadow
+  goimports:
+    local-prefixes: github.com/clstb/wanda
+  gocritic:
+    disabled-checks:
+      - ifElseChain
+      - dupBranchBody
+  unparam:
+    check-exported: false
+
+issues:
+  exclude-use-default: false
+  max-issues-per-linter: 0
+  max-same-issues: 0

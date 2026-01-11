@@ -1,0 +1,53 @@
+.factory
+.serena
+
+# Binaries for programs and plugins
+*.dll
+*.so
+*.dylib
+wanda
+library_usage
+!cmd/wanda
+!examples/library_usage
+
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.txt
+coverage_*.txt
+cov.txt
+
+# Dependency directories
+vendor/
+node_modules/
+pkg/layout/node_modules/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+bin/
+
+# Configuration files
+.config/
+
+# Temporary files
+tmp/
+*.tmp
