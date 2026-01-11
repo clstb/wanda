@@ -6,6 +6,9 @@ A fast, interactive terminal graph visualizer written in Go. Wanda is a port of 
 ![Go Version](https://img.shields.io/badge/go-1.25.5%2B-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)
 
+<img width="895" height="929" alt="image" src="https://github.com/user-attachments/assets/b953eaca-d274-40b2-8b11-c3f451534fb5" />
+
+
 ## ✨ Features
 
 - **Library & CLI**: Use as a standalone tool or embed in your own applications
