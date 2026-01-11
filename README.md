@@ -28,6 +28,8 @@ A fast, interactive terminal graph visualizer written in Go. Wanda is a port of 
 go install github.com/clstb/wanda/cmd/wanda@latest
 ```
 
+Wanda packages a compiled version of [elkjs](https://github.com/kieler/elkjs) for layout algorithms, thus install can be slow.
+
 ### Build Locally
 
 ```bash
